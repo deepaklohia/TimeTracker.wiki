@@ -1,1 +1,1 @@
-[Basic_ExcelTimeTracker v3.2](https://github.com/deepaklohia/TimeTracker/blob/master/Basic_ExcelTimeTracker%20v3.2.xlsm)
+[Basic_ExcelTimeTracker v3.2](https://github.com/deepaklohia/TimeTracker/raw/master/Basic_ExcelTimeTracker%20v3.2.xlsm)
